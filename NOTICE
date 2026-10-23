@@ -1,0 +1,16 @@
+Colonial Compendium — one mod file containing these mods (fleet ports to Minecraft 26.1.2 / NeoForge 26.1.2.122),
+each under its own license (full texts in LICENSES/), each keeping its own mod id:
+  MineColonies, Structurize, BlockUI, Domum Ornamentum, MultiPiston — ldtteam, GPL-3.0
+  MineColonies Tweaks, MineColonies Compatibility — gisellevonbingen, GPL-3.0
+  ColonyPathingEdition — ARxyt, GPL-3.0
+  Trade Post (mctradepost-retro) — Deathfrog, GPL-3.0
+  ColonyLink — GPL-3.0
+  MineColonies Universal Resources — MPL-2.0
+  Volcanic Mason — LGPL-3.0
+  MineColonies Jade crops — MIT; Jade Colonies — GPL-3.0
+  AE2 Colonies — GeneraBlack, MIT
+Sources of the fleet ports: https://github.com/MehanikTMYT (branches port/26.1.2, port/26.1, version/26.1.2---port).
+ColonyLink and AE2 Colonies require Applied Energistics 2 (AE Compendium or AE2 itself).
+Not included (no license file, cannot be redistributed in a merged jar): Greenhouse Gardener, Warehouse Workshop —
+install them separately; their dependency on MineColonies is satisfied by this jar (mod ids are kept).
+Never install the standalone jars of the mods above together with this jar (NeoForge refuses duplicate mod ids).
