@@ -7,7 +7,7 @@ V=${1:-0.1.0}; LIST=modules/$V.list; OUT=colonial_compendium-$V+26.1.2.jar
 [ -f "$LIST" ] || { echo "no $LIST" >&2; exit 2; }
 mapfile -t JARS < <(grep -v '^\s*[#!]' "$LIST" | grep . | sed 's#^#../#')
 LIC="GPL-3.0 (MineColonies, Structurize, BlockUI, Domum Ornamentum, MultiPiston, Tweaks, Compatibility, ColonyPathingEdition, Trade Post, ColonyLink, Jade Colonies); MPL-2.0 (Universal Resources); LGPL-3.0 (Volcanic Mason); MIT (Jade crops, AE2 Colonies)"
-OVR=$(grep "^\s*!override " "$LIST" | sed "s/^\s*!override //" | paste -sd:)
+OVR=$({ grep "^\s*!override " "$LIST" || true; } | sed "s/^\s*!override //" | paste -sd:)
 MERGE_OVERRIDE="$OVR" python3 ../.port-tools/merge-modjars.py "$OUT" "Colonial Compendium $V+26.1.2" "$LIC" "${JARS[@]}"
 python3 - "$OUT" <<'PY'
 import sys, zipfile, glob, os, tomllib
